@@ -1,0 +1,119 @@
+# In-Class Activity: Predict, Trace, and Explain
+
+## Topic
+Loops in Python
+## Learning Goals
+
+By the end of this activity, students should be able to:
+
+1. Trace the execution of a for loop.
+2. Explain how range() determines the number of iterations.
+3. Understand how a while loop condition changes.
+4. Identify common mistakes in loop structures.
+
+## Common Misconceptions
+1. Students may think that the ending number in range() is included.
+2. Students may misunderstand while loop conditions or forget to update the loop variable.
+
+## Materials
+- Projector or classroom computer
+- Student worksheet
+- Python environment
+- Paper or notebook for tracing loop execution
+
+## Activity Instructions
+
+Students will work in pairs or alone
+
+Students should predict the output of each code example before running it in Python.
+
+After completing their predictions, students will run the programs and compare their results.
+
+---
+
+## Step 1: Trace a For Loop
+
+Display the following code:
+
+```python
+for number in range(1, 5):
+    print(number)
+```
+
+### Questions
+
+1. Which numbers will be printed?
+2. Is 5 included in the output?
+3. How many times will the loop run?
+
+### Expected Understanding
+
+The output will be:
+
+```text
+1
+2
+3
+4
+```
+
+The number 5 is not included because the ending value in range() is excluded.
+
+### Misconception Addressed
+This activity helps students recognize off-by-one errors and understand how range() works.
+
+---
+
+## Step 2: Examine a While Loop
+Display the following code:
+
+```python
+count = 1
+
+while count < 4:
+    print(count)
+    count += 1
+```
+
+### Questions
+1. What is the initial value of count?
+2. What happens to count after each iteration?
+3. When does the loop stop?
+4. Why does the condition eventually become false?
+
+### Expected Understanding
+The output will be:
+
+```text
+1
+2
+3
+```
+
+The loop stops when count becomes 4 because the condition count < 4 is no longer true.
+
+### Misconception Addressed
+This activity helps students understand how variable updates affect loop conditions and termination.
+
+---
+
+## Step 3: Discussion
+
+Students will compare the two examples
+
+Discussion questions:
+1. What is the difference between a for loop and a while loop?
+2. How does Python determine when each loop stops?
+3. What mistakes can cause unexpected loop behavior?
+
+The instructor will invite students to explain their answers.
+
+## Instructor Observation
+The instructor should observe students' trace tables and explanations.
+
+If students include 5 in the first example, they may need more practice with range().
+
+If students cannot explain why the while loop stops, they may need more practice tracing variable updates and conditions.
+
+## Conclusion
+This activity gives students an opportunity to predict, trace, and explain loop behavior before relying on program output.
