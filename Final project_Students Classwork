@@ -18,6 +18,7 @@ Before running the code, answer these questions:
 
 3. How many times will the loop run?
 
+
 ### Trace Table
 
 | Iteration | number | Printed Output |
@@ -56,6 +57,8 @@ Before running the code, answer:
 
 3. When does the loop stop?
 
+4. Why does the loop eventually stop?
+
 ### Trace Table
 
 | Condition Check | count | Is count < 4 True? | Printed Value |
@@ -80,6 +83,8 @@ Work with your partner and answer:
 2. Why is it important to update a variable inside a while loop?
 
 3. What is one common mistake students might make when writing loops?
+
+4. What would happen if count += 1 were removed?
 
 ### Final Reflection
 
