@@ -22,7 +22,7 @@ non-negative integer.
 
 
 def total_pages(pages_read):
-    """Return the total number of pages read."""
+    """TODO: Write a docstring describing this function."""
     # TODO: Calculate and return the total.
     pass
 
