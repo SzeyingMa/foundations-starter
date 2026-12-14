@@ -1,73 +1,151 @@
 # CSC110 Final Activities | Foundations Path
 
-The **Foundations** path ends with two individual components: a _final examination_ and a _Learning by Crafting_ activity. 
+## Project Overview
 
-The _final exam_ will be similar in style and structure to the midterm exam. The exam is take home, open note, and untimed. It will be given as a Moodle quiz, and will open on the evening of Monday, December 14th, 2026. The exam period will close on **Tuesday, December 22, 2026, at 3:00 p.m.** 
+This repository contains two individual learning resources designed for a future CSC110 class as part of the Foundations Path Final Activities.
 
-For _Learning by Crafting_, you’ll design two resources for a future CSC110 class: 
+The project includes:
 
-1. a homework assignment
-2. an in-class activity. 
+1. A homework assignment about Python lists.
+2. An in-class activity about Python loops.
 
-Choose topics you found challenging. Writing instructions, anticipating common mistakes, and working through your own materials will help you strengthen your understanding and prepare for the final exam.
+The goal of these resources is to help students practice fundamental Python programming concepts, understand common mistakes, and improve their problem-solving and debugging skills.
 
-Complete both components individually. The deadlines and submission instructions below are for Learning by Crafting.
+---
 
-## What you’ll create
+## 1. Homework Assignment: Reading Log Analyzer
 
-| Artifact | What to include |
-|---|---|
-| **Homework assignment** | Student instructions in the style of CSC110 homework, measurable learning outcomes, starter code that shows where students should write docstrings, and a complete example solution. |
-| **In-class activity** | An instructor guide with learning goals, a materials list, and directions for running the activity. Include the materials students will use, such as slides, a handout, a worksheet, or a physical manipulative. |
+### Topic
 
-Design the homework so students can solve it in more than one way. Aim for a task a typical CSC110 student can complete by writing **20–30 lines of code**, excluding comments and docstrings. Comment your example solution and write a docstring for every function in it.
+Python Lists and Functions
 
-Choose a **different topic** for the in-class activity. Give students something to do with the concept, such as tracing a loop, explaining why a function behaves unexpectedly, or comparing two approaches. Design the activity so the instructor can see what students understand and where they are getting stuck.
+### Learning Outcomes
 
-Use GitHub to track your work. You may use additional imports, algorithms, or modules if you can explain how they support the assignment. If you copy a block of code, mark its boundaries with comments, cite the original source next to the block, and include the source in the references at the top of the file.
+By completing this assignment, students will be able to:
 
-## Deadlines
+Write functions that process information stored in a Python list.
 
-| What’s due | Deadline |
-|---|---|
-| Proposal | Monday, November 16, 2026 |
-| Design | Monday, November 23, 2026 |
-| Prototype I | Monday, November 30, 2026 |
-| Prototype II | Monday, December 7, 2026 |
-| Demo Day (optional) | Monday, December 14, 2026 |
-| Final submission | **Tuesday, December 22, 2026, at 3:00 p.m.** |
+Use loops and conditionals to calculate totals, count values, and identify the largest value in a list.
 
-The final submission deadline is firm.
+### Files
 
-## Proposal
+Homework.py: Starter code for students to complete.
+Reading_Log_Analyzer_Example.py: Complete example solution.
 
-Use the proposal form linked on Moodle.
+### Learning Outcomes
 
-Propose two topics from this list: **functions, conditionals, loops, nested loops, strings, and lists**. For each topic, include:
+By completing this assignment, students should be able to:
 
-- Two possible learning outcomes for a homework assignment. Use observable verbs from Bloom’s Taxonomy, such as *trace*, *write*, or *debug*.
-- Two common mistakes or misconceptions an in-class activity could help students recognize and address.
+1. **Write** Python functions that process numerical data stored in a list.
+2. **Use** loops and accumulators to calculate the total and average of a list.
+3. **Apply** conditional statements to count values that meet a given requirement.
+4. **Identify** the largest value in a list using iteration and comparison.
 
-## Design
+### How to Run the Homework
 
-Create a pdf that includes:
+1. Download or clone this repository.
+2. Open the `Reading_Log_Analyzer_HW.py` file in Thonny.
+3. Complete the four functions by replacing the `pass` statements.
+4. Save your work.
+5. Run the program and check the output using the sample reading log.
 
-- **Topic choices.** Identify which topic you’ll use for the homework and which you’ll use for the in-class activity.
-- **Homework plan.** Describe the overall task and the three or four smaller tasks students will complete to accomplish it.
-- **Activity plan.** Describe what students will do, outline at least two prompts or steps, and explain how they will help surface or address the mistakes or misconceptions you identified.
-- **GitHub progress.** Include a screenshot of your repository, created through the final project assignment on GitHub, showing at least two commits. Edits to Markdown files count.
+The example solution can be opened separately to review one possible approach.
 
-## Prototypes and final submission
+---
+
+## 2. In-Class Activity: Predict, Trace, and Explain
+
+### Topic
+
+Python Loops (`for` Loops and `while` Loops)
+
+### Description
+
+Predict, Trace, and Explain is an in-class activity designed to help students understand how Python loops execute.
+
+Students will predict program outputs before running the code, complete trace tables, and explain how loop variables and conditions change during execution.
+
+Students may work individually or with a partner.
+
+### Learning Goals
+
+By the end of this activity, students should be able to:
+
+1. Trace the execution of a `for` loop.
+2. Explain how `range()` determines the number of iterations.
+3. Understand how a `while` loop condition changes.
+4. Identify common mistakes in loop structures.
+
+### Common Mistakes and Misconceptions Addressed
+
+The activity focuses on the following misconceptions:
+
+1. **Misunderstanding the ending value in `range()`:** Students may think that the ending number is included in the sequence.
+
+2. **Misunderstanding `while` loop conditions:** Students may not understand that a `while` loop continues only while its condition is `True`.
+
+3. **Forgetting to update the loop variable:** Students may forget to change the variable inside a `while` loop.
+
+4. **Confusing printed values with updated values:** Students may not understand the order in which statements execute during each iteration.
+
+### Activity Materials
+
+- `Instructor_Guide.md`: Instructions and guidance for running the activity.
+- `Student_Worksheet.md`: Student questions, prediction exercises, trace tables, and reflection questions.
+- Thonny: Python programming environment used to run the code examples.
+
+### How to Use the Activity Materials
+
+**For instructors:**
+
+1. Open `Instructor_Guide.md`.
+2. Review the learning goals and common misconceptions.
+3. Prepare the code examples in Thonny.
+4. Follow the activity steps and discussion prompts.
+5. Observe student predictions, trace tables, and explanations to assess understanding.
+
+**For students:**
+
+1. Open `Student_Worksheet.md`.
+2. Read each code example carefully.
+3. Predict the output before running the program.
+4. Complete the trace tables.
+5. Run the code in Thonny and compare the actual output with your prediction.
+6. Complete the discussion questions and final reflection.
+
+---
+
+## 3. Repository Structure
+
+```text
+-README.md: Overview of the project, learning outcomes, misconceptions, and instructions.
+
+-Homework.py: Homework starter code.
+
+-Reading_Log_Analyzer_Example.py: Complete homework example solution.
+
+-Instructor_Guide.md: In class activity instructor guide.
+
+-Student Classwork.py: Student-facing activity materials.
+```
+
+---
+
+## 4. Tools and Technologies
+
+- **Thonny:** Used as the Python programming environment.
+- **Markdown:** Used to create the README, instructor guide, and student worksheet.
+- **GitHub:** Used to organize files and track project progress through commits.
+
+---
+
+## 5. Educational Design
 
 
-For each prototype and the final submission, commit and push your work to GitHub, then submit your repository through the corresponding Gradescope assignment. Your repository should contain the current versions of both artifacts, all files needed to run your code, and a `README.md`. Use the README to list the homework learning outcomes and the mistakes or misconceptions addressed by the activity. Explain how to run the code and where to find the activity materials.
+Homework: Lists in Python.
 
-Keep the starter code (for example, `[Name]_HW.py`) separate from the example solution. Include any supporting Python files, images, or other materials. If your activity uses a physical manipulative, include a digital copy or enough information for an instructor to reproduce it.
+In-class activity: Loops in Python.
 
-| Milestone | What to submit |
-|---|---|
-| **Prototype I** | A working draft of the homework’s core task and a first version of the activity’s main exercise or prompts. Include a brief outline of how the instructor will run the activity. |
-| **Prototype II · Homework** | Submit a near-complete draft with the learning outcomes, full student instructions, draft starter code, and a draft or detailed outline of the example solution. A reader should be able to follow the assignment from start to finish. |
-| **Prototype II · In-class activity** | Submit a near-complete draft with the learning goals, materials list, step-by-step instructor guide, and draft student materials for each step. Include notes on what student responses or actions would reveal about the misconceptions you identified. A reader should be able to walk through the activity from start to finish. |
-| **Demo Day** | Bring a near-complete version of your materials. Be ready to show how students would get started on the homework or walk through part of the activity. |
-| **Final submission** | The complete homework instructions, learning outcomes, starter code, and working example solution. Include the finished instructor guide, student materials, README, and supporting files. |
+---
+
+The code examples and learning materials in this repository were prepared for this CSC110 educational project.lete homework instructions, learning outcomes, starter code, and working example solution. Include the finished instructor guide, student materials, README, and supporting files. |
