@@ -23,6 +23,7 @@ By the end of this activity, students should be able to:
 
 - Student worksheet
 - Paper or a shared document for recording predictions and answers
+- Thonny to run the code examples.
 
 ## Activity Instructions
 
@@ -111,6 +112,7 @@ Then run the code and compare the output with their predictions.
 2. What happens to `count` after each iteration?
 3. When does the loop stop?
 4. Why does the condition eventually become false?
+5. When count is printed, has count already been increased by 1? What is the value of count after the update?
 
 ### Expected Understanding
 
@@ -213,5 +215,4 @@ The instructor can use these observations to decide which loop concepts need add
 
 ## Conclusion
 
-This activity gives students an opportunity to predict, trace, and explain loop behavior before relying on program output. Working with a partner and completing the worksheet helps students identify mistakes and develop a better understanding of Python loops.rsion of the in-class loop activity.
-* Student worksheet and instructor directions.
+This activity gives students an opportunity to predict, trace, and explain loop behavior before relying on program output. Working with a partner and completing the worksheet helps students identify mistakes and develop a better understanding of Python.
