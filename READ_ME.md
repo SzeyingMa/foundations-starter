@@ -143,6 +143,7 @@ The activity focuses on the following misconceptions:
 
 
 Homework: Lists in Python.
+
 In-class activity: Loops in Python.
 
 ---
